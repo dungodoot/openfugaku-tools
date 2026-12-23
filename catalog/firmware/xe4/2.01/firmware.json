@@ -8,9 +8,8 @@
     "kind": "loader"
   },
   "dram_address_space": {
-    "limit_bytes": 4026531840,
-    "bus_limit_bytes": 4294967296,
-    "basis": "Provisional address-space limits copied from the X-T4 2.12 sibling: 0xf0000000 for processors and 0x100000000 for bus masters. The X-E4 2.01 still memory plan has not been located, and installed DRAM capacity is unknown."
+    "limit_bytes": 2147483648,
+    "basis": "The X-E4 2.01 memory-plan table at 0x0251290c..0x0251cc74 holds 357 buffer records of seven words (4, type, address, size, 0, 0, 0). Types 0 to 3 place buffers in the four 512 MiB areas below 0x80000000: type 0 from 0x18f2e000 to 0x1fff8000, type 1 from 0x26300000 to 0x40000000, type 2 from 0x43c48000 to 0x60000000 and type 3 from 0x63c48000 to 0x80000000, where the last buffer, 0x7f98c000 of 0x674000 bytes, ends. No planned buffer ends above it, so the DRAM space the plan reaches ends at 0x80000000 (2 GiB). The processors map only its first 1 GiB (the body's dram_basis); the plan's buffers above that are reached by bus masters."
   },
   "update": {
     "size": 50136328,

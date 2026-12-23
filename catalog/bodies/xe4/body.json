@@ -3,6 +3,7 @@
   "schema": 1,
   "id": "xe4",
   "soc_id": "xp4",
+  "dram_bytes": 1073741824,
   "hardware": {
     "board": {
       "block_overrides": [
@@ -25,7 +26,7 @@
           }
         }
       ],
-      "dram_basis": "Declared virtual 512 MiB address-space bound used for the Discovery run; physical DRAM size is unknown."
+      "dram_basis": "Read from a running X-E4 2.01 in service mode: its live level-1 translation table at 0x11c000 maps normal memory for the processors from 0x0 to exactly 0x40000000 and nothing above it below the device windows at 0xf0000000. The eleven stock code ranges the bulk facts hash (0x01187c4c..0x0206c808) read differently 512 MiB higher, and every sample from 0x10000000 to 0x40000000 holds data, so the mapped 1 GiB is distinct, unaliased DRAM."
     },
     "reset_inputs": {
       "adc_input": {
