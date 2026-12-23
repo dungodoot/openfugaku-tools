@@ -379,6 +379,8 @@ test('the guide shows the chosen camera’s own service combination or says it i
     expect(combination()).toEqual(held);
     await chooseCamera(host, 'X-T10');
     expect(combination()).toEqual(held);
+    await chooseCamera(host, 'X-E4');
+    expect(combination()).toEqual(held);
     await chooseCamera(host, 'X-E5');
     expect(combination()).toEqual(held);
     expect(host.textContent).not.toContain('service-mode combination is unknown');
