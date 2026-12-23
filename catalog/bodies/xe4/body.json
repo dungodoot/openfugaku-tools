@@ -3,7 +3,6 @@
   "schema": 1,
   "id": "xe4",
   "soc_id": "xp4",
-  "dram_bytes": 1073741824,
   "hardware": {
     "board": {
       "block_overrides": [
@@ -26,7 +25,7 @@
           }
         }
       ],
-      "dram_basis": "Read from a running X-E4 2.01 in service mode: its live level-1 translation table at 0x11c000 maps normal memory for the processors from 0x0 to exactly 0x40000000 and nothing above it below the device windows at 0xf0000000. The eleven stock code ranges the bulk facts hash (0x01187c4c..0x0206c808) read differently 512 MiB higher, and every sample from 0x10000000 to 0x40000000 holds data, so the mapped 1 GiB is distinct, unaliased DRAM."
+      "dram_basis": "Installed capacity not stated: the firmware uses 2 GiB, of which 1 GiB is measured. A running X-E4 2.01 in service mode had normal memory mapped for the processors from 0x0 to 0x40000000; the eleven stock code ranges the bulk facts hash (0x01187c4c..0x0206c808) read differently 512 MiB higher, and every sample from 0x10000000 to 0x40000000 held data, so that 1 GiB is distinct, unaliased DRAM. The mapping is not the capacity: the firmware maps four 512 MiB areas (0x0, 0x20000000, 0x40000000 and 0x60000000, listed at 0x0156cc90) for the processors only while a client needs them (0x011e21ac maps, 0x011e2444 unmaps), and its memory plan places buffers up to 0x80000000 (the firmware record's dram_address_space)."
     },
     "reset_inputs": {
       "adc_input": {

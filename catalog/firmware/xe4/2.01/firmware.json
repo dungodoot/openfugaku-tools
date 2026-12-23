@@ -9,7 +9,7 @@
   },
   "dram_address_space": {
     "limit_bytes": 2147483648,
-    "basis": "The X-E4 2.01 memory-plan table at 0x0251290c..0x0251cc74 holds 357 buffer records of seven words (4, type, address, size, 0, 0, 0). Types 0 to 3 place buffers in the four 512 MiB areas below 0x80000000: type 0 from 0x18f2e000 to 0x1fff8000, type 1 from 0x26300000 to 0x40000000, type 2 from 0x43c48000 to 0x60000000 and type 3 from 0x63c48000 to 0x80000000, where the last buffer, 0x7f98c000 of 0x674000 bytes, ends. No planned buffer ends above it, so the DRAM space the plan reaches ends at 0x80000000 (2 GiB). The processors map only its first 1 GiB (the body's dram_basis); the plan's buffers above that are reached by bus masters."
+    "basis": "The X-E4 2.01 memory-plan table at 0x0251290c..0x0251cc74 holds 357 buffer records of seven words (4, type, address, size, 0, 0, 0). Types 0 to 3 place buffers in the four 512 MiB areas below 0x80000000: type 0 from 0x18f2e000 to 0x1fff8000, type 1 from 0x26300000 to 0x40000000, type 2 from 0x43c48000 to 0x60000000 and type 3 from 0x63c48000 to 0x80000000, where the last buffer, 0x7f98c000 of 0x674000 bytes, ends. No planned buffer ends above it, so the DRAM space the plan reaches ends at 0x80000000 (2 GiB). The processors see the same 2 GiB: the firmware maps the four 512 MiB areas below 0x80000000 for them on demand, from the area table at 0x0156cc90 (0x011e21ac maps an area a client needs, 0x011e2444 unmaps one no client needs)."
   },
   "update": {
     "size": 50136328,

@@ -1,4 +1,8 @@
-//! Probe how much DRAM an X-E4 2.01 in service mode decodes, reading only.
+//! Probe the DRAM an X-E4 2.01 in service mode maps for its processors, reading only.
+//!
+//! The report is the mapping at the moment of the probe, not the installed
+//! capacity: the firmware maps its four 512 MiB areas below 0x80000000 for the
+//! processors only while a client needs them (the area table at 0x0156cc90).
 //!
 //! xe4_dram_probe [--device BUS-PORTS]
 //! xe4_dram_probe --table FILE
