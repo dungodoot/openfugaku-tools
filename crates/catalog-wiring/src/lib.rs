@@ -2157,6 +2157,23 @@ mod tests {
     }
 
     #[test]
+    fn xe4_menu_ok_is_a_configuration_band_on_the_12_bit_xp4_adc() {
+        use fujimod_catalog_controls::AdcInterval;
+        let selection = ReferenceCatalog::bundled()
+            .unwrap()
+            .resolve_firmware("xe4-201")
+            .unwrap();
+        // The XP4 ADC takes samples up to 4095; bands resolved against more
+        // levels ask it for samples it refuses.
+        assert_eq!(super::locate(&selection).unwrap().analog_levels, 4096);
+        let menu = super::analog_key(&selection, "exe_m").unwrap().unwrap();
+        assert_eq!(menu.channel, 3);
+        assert_eq!(menu.analog_levels, 4096);
+        assert!(matches!(menu.band, AdcInterval::ConfigurationU16 { .. }));
+        assert!(menu.calibration.is_some());
+    }
+
+    #[test]
     fn x70_menu_ok_resolves_to_one_configuration_band_on_its_adc_channel() {
         use fujimod_catalog_controls::AdcInterval;
         let selection = ReferenceCatalog::bundled()
