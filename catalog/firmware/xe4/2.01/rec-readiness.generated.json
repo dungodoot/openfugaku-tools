@@ -1,0 +1,38 @@
+{
+  "$schema": "https://fujimod.com/schemas/rec-readiness.generated.schema.json",
+  "schema": 1,
+  "id": "xe4-201-rec-readiness",
+  "firmware_id": "xe4-201",
+  "firmware_sha256": "ce80e4a88f0fffff998d3144ef51411d8285d16c06e4791c89cd36823769f8c2",
+  "ui_mode": {
+    "address": 28243672,
+    "bytes": 1
+  },
+  "pending_mode": {
+    "address": 28243675,
+    "bytes": 1
+  },
+  "system_mode": {
+    "address": 28172768,
+    "bytes": 1
+  },
+  "menu_active": {
+    "address": 27033160,
+    "bytes": 4
+  },
+  "rec_ui_mode": 3,
+  "rec_system_mode": 1,
+  "settle_milliseconds": 0,
+  "identity_checks": [
+    {
+      "address": 19343616,
+      "size": 36,
+      "sha256": "e90e5a2be5bb560830d326f40f633f689acb9055d9f61eb303c82b205fd64650"
+    },
+    {
+      "address": 35330004,
+      "size": 180,
+      "sha256": "d4e5dc15bf8819a74293fb0a6f340b5ebd186a384162361007d1dcc0622e642e"
+    }
+  ]
+}
