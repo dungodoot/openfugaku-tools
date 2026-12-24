@@ -44,6 +44,7 @@
       256
     ]
   },
+  "analog_levels": 4096,
   "boot": {
     "sd": {
       "usb": false,
