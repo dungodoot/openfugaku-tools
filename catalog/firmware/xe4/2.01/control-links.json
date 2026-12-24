@@ -1,0 +1,352 @@
+{
+  "$schema": "https://fujimod.com/schemas/control-links.schema.json",
+  "schema": 1,
+  "id": "xe4-201-control-links",
+  "firmware_id": "xe4-201",
+  "inputs": [
+    {
+      "id": "row-16",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 16 is the debug key E-D-3.0 (event 12354), a configuration_u16 band on ADC channel 7, the -3 position of the exposure compensation dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-17",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 17 is the debug key E-D-2.7 (event 12353), a configuration_u16 band on ADC channel 7, the -8/3 position of the exposure compensation dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-18",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 18 is the debug key E-D-2.3 (event 12352), a configuration_u16 band on ADC channel 7, the -7/3 position of the exposure compensation dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-19",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 19 is the debug key E-D-2.0 (event 12351), a configuration_u16 band on ADC channel 7, the -2 position of the exposure compensation dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-20",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 20 (event 12350) is a configuration_u16 band on ADC channel 7 between the named exposure compensation rows, so it is the -5/3 EV detent: the channel's 21 rows step one band per third of a stop from E-D-3.0 to E-D+3.0, in event and band order. The debug-key table gives this event no name of its own: it lists both E-D+1.7 and E-D+1.3 as 12340 and both E-D-1.3 and E-D-1.7 as 12350, so the generator left 12340, 12341, 12349 and 12350 without a key and the position is bound by its row. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-21",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 21 (event 12349) is a configuration_u16 band on ADC channel 7 between the named exposure compensation rows, so it is the -4/3 EV detent: the channel's 21 rows step one band per third of a stop from E-D-3.0 to E-D+3.0, in event and band order. The debug-key table gives this event no name of its own: it lists both E-D+1.7 and E-D+1.3 as 12340 and both E-D-1.3 and E-D-1.7 as 12350, so the generator left 12340, 12341, 12349 and 12350 without a key and the position is bound by its row. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-22",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 22 is the debug key E-D-1.0 (event 12348), a configuration_u16 band on ADC channel 7, the -1 position of the exposure compensation dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-23",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 23 is the debug key E-D-0.7 (event 12347), a configuration_u16 band on ADC channel 7, the -2/3 position of the exposure compensation dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-24",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 24 is the debug key E-D-0.3 (event 12346), a configuration_u16 band on ADC channel 7, the -1/3 position of the exposure compensation dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-25",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 25 is the debug key E-D=0 (event 12345), a configuration_u16 band on ADC channel 7, the 0 position of the exposure compensation dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-26",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 26 is the debug key E-D+0.3 (event 12344), a configuration_u16 band on ADC channel 7, the 1/3 position of the exposure compensation dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-27",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 27 is the debug key E-D+0.7 (event 12343), a configuration_u16 band on ADC channel 7, the 2/3 position of the exposure compensation dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-28",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 28 is the debug key E-D+1.0 (event 12342), a configuration_u16 band on ADC channel 7, the +1 position of the exposure compensation dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-29",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 29 (event 12341) is a configuration_u16 band on ADC channel 7 between the named exposure compensation rows, so it is the 4/3 EV detent: the channel's 21 rows step one band per third of a stop from E-D-3.0 to E-D+3.0, in event and band order. The debug-key table gives this event no name of its own: it lists both E-D+1.7 and E-D+1.3 as 12340 and both E-D-1.3 and E-D-1.7 as 12350, so the generator left 12340, 12341, 12349 and 12350 without a key and the position is bound by its row. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-30",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 30 (event 12340) is a configuration_u16 band on ADC channel 7 between the named exposure compensation rows, so it is the 5/3 EV detent: the channel's 21 rows step one band per third of a stop from E-D-3.0 to E-D+3.0, in event and band order. The debug-key table gives this event no name of its own: it lists both E-D+1.7 and E-D+1.3 as 12340 and both E-D-1.3 and E-D-1.7 as 12350, so the generator left 12340, 12341, 12349 and 12350 without a key and the position is bound by its row. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-31",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 31 is the debug key E-D+2.0 (event 12339), a configuration_u16 band on ADC channel 7, the +2 position of the exposure compensation dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-32",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 32 is the debug key E-D+2.3 (event 12338), a configuration_u16 band on ADC channel 7, the 7/3 position of the exposure compensation dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-33",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 33 is the debug key E-D+2.7 (event 12337), a configuration_u16 band on ADC channel 7, the 8/3 position of the exposure compensation dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-34",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 34 is the debug key E-D+3.0 (event 12336), a configuration_u16 band on ADC channel 7, the +3 position of the exposure compensation dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-35",
+      "target": {
+        "kind": "control",
+        "control_id": "exposure_compensation_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 35 is the debug key E-D=C (event 12355), a configuration_u16 band on ADC channel 7, the C position of the exposure compensation dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-36",
+      "target": {
+        "kind": "control",
+        "control_id": "shutter_speed_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 36 is the debug key S-B (event 12335), a configuration_u16 band on ADC channel 6, a position of the shutter speed dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-37",
+      "target": {
+        "kind": "control",
+        "control_id": "shutter_speed_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 37 is the debug key S-T (event 12334), a configuration_u16 band on ADC channel 6, a position of the shutter speed dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-38",
+      "target": {
+        "kind": "control",
+        "control_id": "shutter_speed_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 38 is the debug key S-1/1 (event 12333), a configuration_u16 band on ADC channel 6, a position of the shutter speed dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-39",
+      "target": {
+        "kind": "control",
+        "control_id": "shutter_speed_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 39 is the debug key S-1/2 (event 12332), a configuration_u16 band on ADC channel 6, a position of the shutter speed dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-40",
+      "target": {
+        "kind": "control",
+        "control_id": "shutter_speed_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 40 is the debug key S-1/4 (event 12331), a configuration_u16 band on ADC channel 6, a position of the shutter speed dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-41",
+      "target": {
+        "kind": "control",
+        "control_id": "shutter_speed_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 41 is the debug key S-1/8 (event 12330), a configuration_u16 band on ADC channel 6, a position of the shutter speed dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-42",
+      "target": {
+        "kind": "control",
+        "control_id": "shutter_speed_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 42 is the debug key S-1/15 (event 12329), a configuration_u16 band on ADC channel 6, a position of the shutter speed dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-43",
+      "target": {
+        "kind": "control",
+        "control_id": "shutter_speed_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 43 is the debug key S-1/30 (event 12328), a configuration_u16 band on ADC channel 6, a position of the shutter speed dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-44",
+      "target": {
+        "kind": "control",
+        "control_id": "shutter_speed_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 44 is the debug key S-1/60 (event 12327), a configuration_u16 band on ADC channel 6, a position of the shutter speed dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-45",
+      "target": {
+        "kind": "control",
+        "control_id": "shutter_speed_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 45 is the debug key S-1/125 (event 12326), a configuration_u16 band on ADC channel 6, a position of the shutter speed dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-47",
+      "target": {
+        "kind": "control",
+        "control_id": "shutter_speed_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 47 is the debug key S-1/250 (event 12324), a configuration_u16 band on ADC channel 6, a position of the shutter speed dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-48",
+      "target": {
+        "kind": "control",
+        "control_id": "shutter_speed_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 48 is the debug key S-1/500 (event 12323), a configuration_u16 band on ADC channel 6, a position of the shutter speed dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-49",
+      "target": {
+        "kind": "control",
+        "control_id": "shutter_speed_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 49 is the debug key S-1/1000 (event 12322), a configuration_u16 band on ADC channel 6, a position of the shutter speed dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-50",
+      "target": {
+        "kind": "control",
+        "control_id": "shutter_speed_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 50 is the debug key S-1/2000 (event 12321), a configuration_u16 band on ADC channel 6, a position of the shutter speed dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-51",
+      "target": {
+        "kind": "control",
+        "control_id": "shutter_speed_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 51 is the debug key S-1/4000 (event 12320), a configuration_u16 band on ADC channel 6, a position of the shutter speed dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-52",
+      "target": {
+        "kind": "control",
+        "control_id": "shutter_speed_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 52 is the debug key S-A (event 12317), a configuration_u16 band on ADC channel 6, a position of the shutter speed dial. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-53",
+      "target": {
+        "kind": "control",
+        "control_id": "shutter_speed_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 53 (event 12318) is the band on ADC channel 6 next to S-A at the end of the dial's ladder, which runs B, T, 1 s to 1/4000 s, A in band order; the dial's only unnamed position is P, which sits beside A. The debug-key table has no name for event 12318. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-62",
+      "target": {
+        "kind": "control",
+        "control_id": "fn_button"
+      },
+      "basis": "X-E4 2.01 scanner row 62 is the debug key FUNCTION (event 33), read directly from GPIO 0.14 active low, the Fn button. The body has no other control that key names. Located in firmware; the contact has not been read on a camera."
+    },
+    {
+      "id": "row-64",
+      "target": {
+        "kind": "control",
+        "control_id": "focus_stick"
+      },
+      "basis": "X-E4 2.01 scanner row 64 is the debug key 8DIR_PUSH (event 66), a configuration_u16 band on ADC channel 3 beside EXE_M and DISP_B, the focus stick's centre press. Located in firmware; the band has not been read on a camera."
+    },
+    {
+      "id": "row-67",
+      "target": {
+        "kind": "control",
+        "control_id": "ael_afl_button"
+      },
+      "basis": "X-E4 2.01 scanner row 67 is the debug key AEAF_LOCK (event 8229), read directly from GPIO 7.5 active low, the AEL/AFL button. The body has no other control that key names. Located in firmware; the contact has not been read on a camera."
+    },
+    {
+      "id": "row-68",
+      "target": {
+        "kind": "control",
+        "control_id": "drive_delete_button"
+      },
+      "basis": "X-E4 2.01 scanner row 68 is the debug key DRIVE (event 17), read directly from GPIO 7.7 active low, the DRIVE/DELETE button. The body has no other control that key names. Located in firmware; the contact has not been read on a camera."
+    },
+    {
+      "id": "row-69",
+      "target": {
+        "kind": "control",
+        "control_id": "front_command_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 69 is the debug key CMD_PUSH (event 36), read directly from GPIO 0.13 active low, the front command dial press. The body has no other control that key names. Located in firmware; the contact has not been read on a camera."
+    },
+    {
+      "id": "row-70",
+      "target": {
+        "kind": "control",
+        "control_id": "q_button"
+      },
+      "basis": "X-E4 2.01 scanner row 70 is the debug key K_Q (event 43), read directly from GPIO 7.8 active low, the Q button. The body has no other control that key names. Located in firmware; the contact has not been read on a camera."
+    }
+  ]
+}

@@ -71,12 +71,19 @@
       "location": "rear",
       "manual_page": 3,
       "face": "AEL/AFL",
+      "connection_ids": [
+        "controls-gpio-7-5"
+      ],
       "assignable": true,
       "pushable": true,
       "default_function": "Lock exposure and focus.",
       "mechanical": false,
       "behavior": {
-        "kind": "button"
+        "kind": "button",
+        "press": {
+          "kind": "debug_key",
+          "name": "AEAF_LOCK"
+        }
       }
     },
     "battery_chamber_cover_latch": {
@@ -134,12 +141,19 @@
       "location": "rear",
       "manual_page": 3,
       "face": "DRIVE",
+      "connection_ids": [
+        "controls-gpio-7-7"
+      ],
       "assignable": false,
       "pushable": true,
       "default_function": "Display the drive-mode menu; delete pictures during playback.",
       "mechanical": false,
       "behavior": {
-        "kind": "button"
+        "kind": "button",
+        "press": {
+          "kind": "debug_key",
+          "name": "DRIVE"
+        }
       }
     },
     "exposure_compensation_dial": {
@@ -147,6 +161,9 @@
       "location": "top",
       "manual_page": 2,
       "short_name": "EV",
+      "connection_ids": [
+        "controls-adc-7"
+      ],
       "assignable": false,
       "pushable": false,
       "positions": [
@@ -155,24 +172,60 @@
           "label": "-3"
         },
         {
+          "id": "-8/3"
+        },
+        {
+          "id": "-7/3"
+        },
+        {
           "id": "-2",
           "label": "-2"
+        },
+        {
+          "id": "-5/3"
+        },
+        {
+          "id": "-4/3"
         },
         {
           "id": "-1",
           "label": "-1"
         },
         {
+          "id": "-2/3"
+        },
+        {
+          "id": "-1/3"
+        },
+        {
           "id": "0",
           "label": "0"
+        },
+        {
+          "id": "1/3"
+        },
+        {
+          "id": "2/3"
         },
         {
           "id": "+1",
           "label": "+1"
         },
         {
+          "id": "4/3"
+        },
+        {
+          "id": "5/3"
+        },
+        {
           "id": "+2",
           "label": "+2"
+        },
+        {
+          "id": "7/3"
+        },
+        {
+          "id": "8/3"
         },
         {
           "id": "+3",
@@ -191,28 +244,164 @@
           "kind": "positions",
           "positions": [
             {
-              "id": "-3"
+              "id": "-3",
+              "key": {
+                "kind": "debug_key",
+                "name": "E-D-3.0"
+              },
+              "asserted": true
             },
             {
-              "id": "-2"
+              "id": "-8/3",
+              "key": {
+                "kind": "debug_key",
+                "name": "E-D-2.7"
+              },
+              "asserted": true
             },
             {
-              "id": "-1"
+              "id": "-7/3",
+              "key": {
+                "kind": "debug_key",
+                "name": "E-D-2.3"
+              },
+              "asserted": true
             },
             {
-              "id": "0"
+              "id": "-2",
+              "key": {
+                "kind": "debug_key",
+                "name": "E-D-2.0"
+              },
+              "asserted": true
             },
             {
-              "id": "+1"
+              "id": "-5/3",
+              "key": {
+                "kind": "scanner_row",
+                "row": "row-20"
+              },
+              "asserted": true
             },
             {
-              "id": "+2"
+              "id": "-4/3",
+              "key": {
+                "kind": "scanner_row",
+                "row": "row-21"
+              },
+              "asserted": true
             },
             {
-              "id": "+3"
+              "id": "-1",
+              "key": {
+                "kind": "debug_key",
+                "name": "E-D-1.0"
+              },
+              "asserted": true
             },
             {
-              "id": "C"
+              "id": "-2/3",
+              "key": {
+                "kind": "debug_key",
+                "name": "E-D-0.7"
+              },
+              "asserted": true
+            },
+            {
+              "id": "-1/3",
+              "key": {
+                "kind": "debug_key",
+                "name": "E-D-0.3"
+              },
+              "asserted": true
+            },
+            {
+              "id": "0",
+              "key": {
+                "kind": "debug_key",
+                "name": "E-D=0"
+              },
+              "asserted": true
+            },
+            {
+              "id": "1/3",
+              "key": {
+                "kind": "debug_key",
+                "name": "E-D+0.3"
+              },
+              "asserted": true
+            },
+            {
+              "id": "2/3",
+              "key": {
+                "kind": "debug_key",
+                "name": "E-D+0.7"
+              },
+              "asserted": true
+            },
+            {
+              "id": "+1",
+              "key": {
+                "kind": "debug_key",
+                "name": "E-D+1.0"
+              },
+              "asserted": true
+            },
+            {
+              "id": "4/3",
+              "key": {
+                "kind": "scanner_row",
+                "row": "row-29"
+              },
+              "asserted": true
+            },
+            {
+              "id": "5/3",
+              "key": {
+                "kind": "scanner_row",
+                "row": "row-30"
+              },
+              "asserted": true
+            },
+            {
+              "id": "+2",
+              "key": {
+                "kind": "debug_key",
+                "name": "E-D+2.0"
+              },
+              "asserted": true
+            },
+            {
+              "id": "7/3",
+              "key": {
+                "kind": "debug_key",
+                "name": "E-D+2.3"
+              },
+              "asserted": true
+            },
+            {
+              "id": "8/3",
+              "key": {
+                "kind": "debug_key",
+                "name": "E-D+2.7"
+              },
+              "asserted": true
+            },
+            {
+              "id": "+3",
+              "key": {
+                "kind": "debug_key",
+                "name": "E-D+3.0"
+              },
+              "asserted": true
+            },
+            {
+              "id": "C",
+              "key": {
+                "kind": "debug_key",
+                "name": "E-D=C"
+              },
+              "asserted": true
             }
           ]
         }
@@ -223,12 +412,19 @@
       "location": "top",
       "manual_page": 2,
       "face": "Fn",
+      "connection_ids": [
+        "controls-gpio-0-14"
+      ],
       "assignable": true,
       "pushable": true,
       "default_function": "Adjust white balance.",
       "mechanical": false,
       "behavior": {
-        "kind": "button"
+        "kind": "button",
+        "press": {
+          "kind": "debug_key",
+          "name": "FUNCTION"
+        }
       }
     },
     "focus_stick": {
@@ -262,6 +458,10 @@
             "kind": "debug_key",
             "name": "8DIR_R"
           }
+        },
+        "press": {
+          "kind": "debug_key",
+          "name": "8DIR_PUSH"
         }
       }
     },
@@ -270,6 +470,9 @@
       "location": "front",
       "manual_page": 2,
       "short_name": "FRONT DIAL",
+      "connection_ids": [
+        "controls-gpio-0-13"
+      ],
       "assignable": true,
       "pushable": true,
       "default_function": "Rotate to adjust the selected command; at default, its roles are program shift or shutter speed, aperture, and exposure compensation. Press the center to cycle roles.",
@@ -278,6 +481,10 @@
         "kind": "dial",
         "motion": {
           "kind": "steps"
+        },
+        "press": {
+          "kind": "debug_key",
+          "name": "CMD_PUSH"
         }
       }
     },
@@ -367,12 +574,19 @@
       "location": "rear",
       "manual_page": 2,
       "face": "Q",
+      "connection_ids": [
+        "controls-gpio-7-8"
+      ],
       "assignable": true,
       "pushable": true,
       "default_function": "Display the Quick Menu.",
       "mechanical": false,
       "behavior": {
-        "kind": "button"
+        "kind": "button",
+        "press": {
+          "kind": "debug_key",
+          "name": "K_Q"
+        }
       }
     },
     "shutter_button": {
@@ -421,6 +635,9 @@
       "location": "top",
       "manual_page": 2,
       "short_name": "SPEED",
+      "connection_ids": [
+        "controls-adc-6"
+      ],
       "assignable": false,
       "pushable": false,
       "positions": [
@@ -501,55 +718,140 @@
           "kind": "positions",
           "positions": [
             {
-              "id": "P"
+              "id": "P",
+              "key": {
+                "kind": "scanner_row",
+                "row": "row-53"
+              },
+              "asserted": true
             },
             {
-              "id": "A"
+              "id": "A",
+              "key": {
+                "kind": "debug_key",
+                "name": "S-A"
+              },
+              "asserted": true
             },
             {
-              "id": "4000"
+              "id": "4000",
+              "key": {
+                "kind": "debug_key",
+                "name": "S-1/4000"
+              },
+              "asserted": true
             },
             {
-              "id": "2000"
+              "id": "2000",
+              "key": {
+                "kind": "debug_key",
+                "name": "S-1/2000"
+              },
+              "asserted": true
             },
             {
-              "id": "1000"
+              "id": "1000",
+              "key": {
+                "kind": "debug_key",
+                "name": "S-1/1000"
+              },
+              "asserted": true
             },
             {
-              "id": "500"
+              "id": "500",
+              "key": {
+                "kind": "debug_key",
+                "name": "S-1/500"
+              },
+              "asserted": true
             },
             {
-              "id": "250"
+              "id": "250",
+              "key": {
+                "kind": "debug_key",
+                "name": "S-1/250"
+              },
+              "asserted": true
             },
             {
-              "id": "125"
+              "id": "125",
+              "key": {
+                "kind": "debug_key",
+                "name": "S-1/125"
+              },
+              "asserted": true
             },
             {
-              "id": "60"
+              "id": "60",
+              "key": {
+                "kind": "debug_key",
+                "name": "S-1/60"
+              },
+              "asserted": true
             },
             {
-              "id": "30"
+              "id": "30",
+              "key": {
+                "kind": "debug_key",
+                "name": "S-1/30"
+              },
+              "asserted": true
             },
             {
-              "id": "15"
+              "id": "15",
+              "key": {
+                "kind": "debug_key",
+                "name": "S-1/15"
+              },
+              "asserted": true
             },
             {
-              "id": "8"
+              "id": "8",
+              "key": {
+                "kind": "debug_key",
+                "name": "S-1/8"
+              },
+              "asserted": true
             },
             {
-              "id": "4"
+              "id": "4",
+              "key": {
+                "kind": "debug_key",
+                "name": "S-1/4"
+              },
+              "asserted": true
             },
             {
-              "id": "2"
+              "id": "2",
+              "key": {
+                "kind": "debug_key",
+                "name": "S-1/2"
+              },
+              "asserted": true
             },
             {
-              "id": "1"
+              "id": "1",
+              "key": {
+                "kind": "debug_key",
+                "name": "S-1/1"
+              },
+              "asserted": true
             },
             {
-              "id": "T"
+              "id": "T",
+              "key": {
+                "kind": "debug_key",
+                "name": "S-T"
+              },
+              "asserted": true
             },
             {
-              "id": "B"
+              "id": "B",
+              "key": {
+                "kind": "debug_key",
+                "name": "S-B"
+              },
+              "asserted": true
             }
           ]
         }

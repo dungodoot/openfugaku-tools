@@ -2174,6 +2174,27 @@ mod tests {
     }
 
     #[test]
+    fn xe4_exposure_dial_thirds_without_debug_names_bind_their_scanner_rows() {
+        let selection = ReferenceCatalog::bundled()
+            .unwrap()
+            .resolve_firmware("xe4-201")
+            .unwrap();
+        let located = super::locate(&selection).unwrap();
+        let dial = located
+            .controls
+            .iter()
+            .find(|row| row.id == "exposure_compensation_dial")
+            .unwrap();
+        assert_eq!(dial.positions.len(), 20);
+        for row in ["row-20", "row-21", "row-29", "row-30"] {
+            assert!(
+                dial.input.get(row).is_some_and(|wires| !wires.is_empty()),
+                "{row} is not wired"
+            );
+        }
+    }
+
+    #[test]
     fn x70_menu_ok_resolves_to_one_configuration_band_on_its_adc_channel() {
         use fujimod_catalog_controls::AdcInterval;
         let selection = ReferenceCatalog::bundled()
