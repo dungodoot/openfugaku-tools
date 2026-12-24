@@ -2174,6 +2174,40 @@ mod tests {
     }
 
     #[test]
+    fn xe4_direct_gpio_buttons_resolve_to_pads_that_rest_released() {
+        let body: serde_json::Value =
+            serde_json::from_str(include_str!("../../../catalog/bodies/xe4/body.json")).unwrap();
+        let levels = body["hardware"]["reset_inputs"]["gpio_input"]["levels"]
+            .as_array()
+            .unwrap();
+        let selection = ReferenceCatalog::bundled()
+            .unwrap()
+            .resolve_firmware("xe4-201")
+            .unwrap();
+        for (name, port, pin) in [
+            ("S1", 0, 0),
+            ("S2", 0, 1),
+            ("CMD_PUSH", 0, 13),
+            ("FUNCTION", 0, 14),
+            ("AEAF_LOCK", 7, 5),
+            ("K_PLAY", 7, 6),
+            ("DRIVE", 7, 7),
+            ("K_Q", 7, 8),
+        ] {
+            let key = super::digital_key(&selection, name).unwrap().unwrap();
+            assert_eq!(
+                (key.port, key.pin, key.active),
+                (port, pin, false),
+                "{name}"
+            );
+            // A pad resting at its pressed level reads as a key held from
+            // power-on, and a press then changes nothing.
+            let level = levels[usize::from(port)].as_u64().unwrap();
+            assert_eq!(level >> pin & 1, 1, "{name} rests pressed");
+        }
+    }
+
+    #[test]
     fn xe4_exposure_dial_thirds_without_debug_names_bind_their_scanner_rows() {
         let selection = ReferenceCatalog::bundled()
             .unwrap()
