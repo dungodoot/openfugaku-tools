@@ -245,6 +245,14 @@
       "basis": "X-E4 2.01 scanner row 45 is the debug key S-1/125 (event 12326), a configuration_u16 band on ADC channel 6, a position of the shutter speed dial. Located in firmware; the band has not been read on a camera."
     },
     {
+      "id": "row-46",
+      "target": {
+        "kind": "control",
+        "control_id": "shutter_speed_dial"
+      },
+      "basis": "X-E4 2.01 scanner row 46 (event 12325, physical key 167) has no debug-key name. It is a configuration_u16 band on ADC channel 6 between S-1/125 (row 45) and S-1/250 (row 47), where the shutter speed dial has its 180X flash-sync detent, confirmed on an owner's X-E4. Located in firmware; the band has not been read on a camera."
+    },
+    {
       "id": "row-47",
       "target": {
         "kind": "control",

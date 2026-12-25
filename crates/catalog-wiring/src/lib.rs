@@ -2229,6 +2229,30 @@ mod tests {
     }
 
     #[test]
+    fn xe4_shutter_dial_180x_binds_the_unnamed_row_between_125_and_250() {
+        let selection = ReferenceCatalog::bundled()
+            .unwrap()
+            .resolve_firmware("xe4-201")
+            .unwrap();
+        let located = super::locate(&selection).unwrap();
+        let dial = located
+            .controls
+            .iter()
+            .find(|row| row.id == "shutter_speed_dial")
+            .unwrap();
+        let order: Vec<&str> = dial.positions.iter().map(|p| p.position.as_str()).collect();
+        let at = order.iter().position(|id| *id == "180X").unwrap();
+        assert_eq!(&order[at - 1..=at + 1], ["250", "180X", "125"]);
+        assert_eq!(dial.positions[at].keys, ["row-46"]);
+        assert!(
+            dial.input
+                .get("row-46")
+                .is_some_and(|wires| !wires.is_empty()),
+            "row-46 is not wired"
+        );
+    }
+
+    #[test]
     fn x70_menu_ok_resolves_to_one_configuration_band_on_its_adc_channel() {
         use fujimod_catalog_controls::AdcInterval;
         let selection = ReferenceCatalog::bundled()

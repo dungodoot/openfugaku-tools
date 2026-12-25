@@ -670,6 +670,10 @@
           "label": "250"
         },
         {
+          "id": "180X",
+          "label": "180X"
+        },
+        {
           "id": "125",
           "label": "125"
         },
@@ -770,6 +774,14 @@
               "key": {
                 "kind": "debug_key",
                 "name": "S-1/250"
+              },
+              "asserted": true
+            },
+            {
+              "id": "180X",
+              "key": {
+                "kind": "scanner_row",
+                "row": "row-46"
               },
               "asserted": true
             },
