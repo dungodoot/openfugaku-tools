@@ -7,13 +7,16 @@
 //! The camera must be connected in service mode with nothing else using its
 //! USB connection. The watch:
 //!
-//! 1. requires the X-E4 product name and internal version, and the stock code
-//!    the catalog's bulk checks hash;
+//! 1. requires the X-E4 product name and internal version;
 //! 2. opens the RAM debug gate (configuration RAM byte 0xf7) when it is
-//!    closed, as the X-E4 stock flash backup does, and closes it afterwards;
-//! 3. reads the camera's own control calibration words once, through the
+//!    closed, as the X-E4 stock flash backup does, because reading camera
+//!    memory needs it, and closes it again on every exit;
+//! 3. before reading anything else, requires the stock code the catalog's bulk
+//!    checks hash, then requires the scanner table to hold the X-E4 2.01
+//!    records, and stops otherwise;
+//! 4. reads the camera's own control calibration words once, through the
 //!    pointer at 0x0173a9a0, and logs each ADC row's two words;
-//! 4. for SECONDS, reads the twelve control ADC samples (0x01715250) and the
+//! 5. for SECONDS, reads the twelve control ADC samples (0x01715250) and the
 //!    75 scanner rows (0x016b1908, 32 bytes each, settled state at +0x19),
 //!    and logs a line whenever the asserted rows change or a sample moves by
 //!    more than a few counts.
@@ -147,7 +150,15 @@ async fn run() -> Result<(), Failure> {
         .await?;
     }
     let mut log = std::fs::File::create(&log_path)?;
-    let outcome = watch(&mut session, limits, seconds, stop.as_deref(), &mut log).await;
+    let outcome = watch(
+        &mut session,
+        &bulk,
+        limits,
+        seconds,
+        stop.as_deref(),
+        &mut log,
+    )
+    .await;
     let restored = if gate == 0 {
         restore_gate(&mut session, page).await
     } else {
@@ -222,11 +233,22 @@ fn u32_at(bytes: &[u8], offset: usize) -> u32 {
 
 async fn watch(
     session: &mut Session,
+    bulk: &FirmwareBulk,
     limits: DebugMemoryLimits,
     seconds: f64,
     stop: Option<&std::path::Path>,
     log: &mut std::fs::File,
 ) -> Result<(), Failure> {
+    // Stock code: each bulk code check must hash as the catalog says.
+    for check in &bulk.code_checks {
+        let address = u32::try_from(check.address | bulk.code_alias)?;
+        let size = u32::try_from(check.size)?;
+        let bytes = read(session, address, size, limits).await?;
+        if format!("{:x}", Sha256::digest(&bytes)) != check.sha256 {
+            return Err(format!("{} at {address:#010x} is not stock; stopping", check.name).into());
+        }
+    }
+    println!("stock code: {} checks match", bulk.code_checks.len());
     // Require the scanner table to hold the records X-E4 2.01 builds: rows 20
     // and 46 are ADC bands on channels 7 and 6, row 62 is a GPIO row.
     let rows = read(session, ROWS, (ROW_COUNT * ROW_BYTES) as u32, limits).await?;
