@@ -15,6 +15,13 @@
     "size": 50136328,
     "sha256": "ce80e4a88f0fffff998d3144ef51411d8285d16c06e4791c89cd36823769f8c2"
   },
+  "boot_rom": {
+    "content": {
+      "size": 32768,
+      "sha256": "2a8b69986dd3fad0b73808c44e0834fa95c7b4e4f84e6c8664d4b0a82f7b24a4"
+    },
+    "address": 4293918720
+  },
   "generated_facts": {
     "cfgdata_location": {
       "address": 24357280,
