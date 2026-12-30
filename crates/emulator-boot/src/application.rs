@@ -2361,6 +2361,23 @@ mod tests {
     }
 
     #[test]
+    fn xe4_rom_start_declares_the_flash_state_its_firmware_programs() {
+        let resolved = ResolvedConfiguration::bundled("xe4-201-handoff").unwrap();
+        let emulation = resolved.processor_emulation().unwrap();
+        let mapped = emulation.storage_mapped_read.as_ref().unwrap();
+        // For manufacturer 0x20 the 2.01 loader writes mode 0x101003 (0x8454) and selects the
+        // flash table at 0xbc18, from which 0x7780 builds the clock and sets sample bit 0.
+        let (control, clock, mode, sample) = (0x8000_80c9u32, 0x0a02_20ec, 0x0010_1003, 1);
+        assert!(mapped.states.iter().any(|state| {
+            control & state.control[0] == state.control[1]
+                && state.clock == clock
+                && state.mode == mode
+                && state.samples.contains(&sample)
+                && state.pad
+        }));
+    }
+
+    #[test]
     fn xt3_rom_boot_definition_deserializes() {
         let resolved = ResolvedConfiguration::bundled("xt3-511").unwrap();
         let catalog = fujimod_catalog::reference::ReferenceCatalog::bundled().unwrap();
