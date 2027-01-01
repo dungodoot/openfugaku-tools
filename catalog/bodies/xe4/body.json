@@ -53,7 +53,7 @@
         ]
       },
       "gpio_input": {
-        "basis": "Declared virtual GPIO startup levels, not measured. Port 0 bits 0 and 1 (shutter S1 and S2, the combined scanner rows 4 and 5), bit 13 (front command dial press, CMD_PUSH, row 69) and bit 14 (Fn, FUNCTION, row 62), and port 7 bits 5 (AEL/AFL, AEAF_LOCK, row 67), 6 (playback, K_PLAY, row 63), 7 (DRIVE/DELETE, DRIVE, row 68) and 8 (Q, K_Q, row 70) rest high: the X-E4 2.01 control IDs read every one of them active low, so a low resting level reads those keys as held from power-on, and a press of a held key changes nothing. The X-T3 and X-S10 declare their button pads high for the same reason. Port 0 bit 11 (row 0, event 50, active low) stays low: its key has no name and the X-S10 reads the same pad as lens detect, and the emulated X-E4 runs with a lens mounted.",
+        "basis": "Declared virtual GPIO startup levels, not measured. Port 0 bits 0 and 1 (shutter S1 and S2, the combined scanner rows 4 and 5), bit 13 (front command dial press, CMD_PUSH, row 69) and bit 14 (Fn, FUNCTION, row 62), and port 7 bits 5 (AEL/AFL, AEAF_LOCK, row 67), 6 (playback, K_PLAY, row 63), 7 (DRIVE/DELETE, DRIVE, row 68) and 8 (Q, K_Q, row 70) rest high: the X-E4 2.01 control IDs read every one of them active low, so a low resting level reads those keys as held from power-on, and a press of a held key changes nothing. The X-T3 and X-S10 declare their button pads high for the same reason. Port 0 bit 11 (row 0, event 50, active low) stays low: its key has no name and the X-S10 reads the same pad as lens detect, and the emulated X-E4 runs with a lens mounted. Port 10 bit 4 is the card detect, active low (2.01 reads it at 0x11d9604 to decide whether a card is present; also the CARD row of the scan table), and is low for the declared card.",
         "levels": [
           24587,
           0,
@@ -65,7 +65,7 @@
           480,
           0,
           0,
-          20,
+          4,
           6,
           0,
           0,
